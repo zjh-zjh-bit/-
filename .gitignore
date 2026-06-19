@@ -1,0 +1,17 @@
+# Gradle缓存
+.gradle/
+build/
+gradle/caches/
+
+# Android Studio本地配置
+.idea/
+*.iml
+local.properties
+
+# 编译输出
+app/build/
+*/build/
+
+# 系统文件
+.DS_Store
+Thumbs.db

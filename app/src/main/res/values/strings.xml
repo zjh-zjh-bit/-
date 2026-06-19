@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">任务管理</string>
+    <string name="today_tasks">今日任务</string>
+    <string name="all_tasks">全部任务</string>
+    <string name="add_task">添加任务</string>
+    <string name="task_content">任务内容</string>
+    <string name="task_date">任务日期</string>
+    <string name="task_priority">任务优先级</string>
+    <string name="priority_high">高优先级</string>
+    <string name="priority_medium_high">中高优先级</string>
+    <string name="priority_medium">中优先级</string>
+    <string name="priority_low">低优先级</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确定</string>
+    <string name="no_tasks">暂无任务</string>
+    <string name="completed">已完成</string>
+    <string name="uncompleted">未完成</string>
+</resources>
